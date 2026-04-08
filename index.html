@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Мой дашборд</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header-content">
+        <div class="logo">
+          <div class="avatar">S</div>
+          <span>Stepan</span>
+        </div>
+        <button id="themeToggle">🌓</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+
+    <!-- Greeting -->
+    <section>
+      <h1>Привет! Я Степан</h1>
+      <p>Frontend-энтузиаст 🧑‍💻 | Планирую создавать полезные и красивые сайты</p>
+    </section>
+
+    <!-- Achievements -->
+    <section>
+      <h2>🏆 Мои достижения</h2>
+      <div class="grid-4">
+        <div><h3>🏊‍♂️ 10 км</h3><p>Проплыл на соревнованиях</p></div>
+        <div><h3>🌐 Лендинг</h3><p>Создал первый сайт</p></div>
+        <div><h3>🌙 Тёмная тема</h3><p>Добавил переключение темы</p></div>
+        <div><h3>🎯 25 км</h3><p>Цель — май 2026</p></div>
+      </div>
+    </section>
+
+    <!-- Tips & Quote -->
+    <div class="grid-2">
+      <section>
+        <h2>💬 Совет пловцу</h2>
+        <blockquote id="советЭлемент">Загрузка...</blockquote>
+        <button id="кнопкаНовыйСовет">Новый совет</button>
+      </section>
+      <section>
+        <h2>✨ Цитата дня</h2>
+        <blockquote id="цитатаЭлемент">Загрузка...</blockquote>
+        <button id="кнопкаЦитата">Новая цитата</button>
+      </section>
+    </div>
+
+    <!-- Todo List -->
+    <section>
+      <h2>✅ Мои задачи</h2>
+      <form id="формаЗадач" class="todo-form">
+        <input type="text" id="полеЗадачи" placeholder="Например: Проплыть 3 км" required>
+        <button type="submit">Добавить</button>
+      </form>
+      <ul id="списокЗадач"></ul>
+    </section>
+
+    <!-- Weather & Exchange -->
+    <div class="grid-2">
+      <section>
+        <h2>🌤️ Погода в Ногинске</h2>
+        <p id="погодаЭлемент">Загрузка...</p>
+      </section>
+      <section>
+        <h2>💱 Курс доллара (ЦБ РФ)</h2>
+        <p id="курсЭлемент">Загрузка...</p>
+      </section>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Сделано с ❤️ и JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
